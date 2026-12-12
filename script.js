@@ -251,9 +251,9 @@ const CHARTS = {
   kku:{ar:'charts/kku_graduates_by_college.svg', en:'charts/kku_graduates_by_college_en.svg',
        title:t('الخريجون حسب الكلية','Graduates by college'),
        note:t('عدد خريجي جامعة الملك خالد في العام ١٤٤٥هـ، أعلى ١٠ كليات.','King Khalid University graduates in 1445 AH, top 10 colleges.')},
-  ksu:{ar:'charts/ksu_students_by_college_2024.svg', en:'charts/ksu_students_by_college_en.svg',
-       title:t('الطلاب المقيدون حسب الكلية','Enrolled students by college'),
-       note:t('طلاب جامعة الملك سعود في ٢٠٢٤، أعلى ١٠ كليات، ويشمل ذلك برنامج السنة الأولى المشتركة.','King Saud University students in 2024, top 10 colleges, including the First Year Common Program.')},
+  ksu:{ar:'charts/ksu_students_by_college_2025.svg', en:'charts/ksu_students_by_college_en.svg',
+       title:t('الطلاب حسب الكلية','Students by college'),
+       note:t('طلاب جامعة الملك سعود في ٢٠٢٥، أعلى ١٠ كليات.','King Saud University students in 2025, top 10 colleges.')},
 };
 
 /* ============ rendering ============ */
