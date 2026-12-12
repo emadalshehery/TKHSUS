@@ -390,7 +390,7 @@ function renderColleges(panel,u){
   wrap.appendChild(g);
   const ch = CHARTS[u.id];
   if(ch) wrap.appendChild(el('div','block chart-block',
-    `<h3>${L(ch.title)}</h3><img src="${ch[lang]}" alt="${L(ch.title)}" loading="lazy"><p class="chart-note">${L(ch.note)}</p>`));
+    `<h3>${L(ch.title)}</h3><img src="${ch[lang]}" alt="${L(ch.title)}" onerror="this.outerHTML='<p class=chart-note>Missing file: '+this.getAttribute('src')+'</p>'"><p class="chart-note">${L(ch.note)}</p>`));
   panel.inner.appendChild(wrap);
 }
  
